@@ -1,0 +1,32 @@
+[gd_scene format=3 uid="uid://bledl6k2pbej7"]
+
+[ext_resource type="Script" uid="uid://briy7slfut7ng" path="res://Assets/CasinoAssets/Blackjack/blackjack_table.gd" id="1_v56ml"]
+[ext_resource type="PackedScene" uid="uid://c338wsieshngn" path="res://Assets/CasinoAssets/Blackjack/blackjack_table.glb" id="2_6vt1r"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_y0jll"]
+size = Vector3(2.0030396, 1.2766235, 1.2825104)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_5u10v"]
+size = Vector3(1.9298804, 1.08, 1.2)
+
+[node name="BlackjackTable" type="Area3D" unique_id=691174413]
+script = ExtResource("1_v56ml")
+
+[node name="blackjack_table" parent="." unique_id=542373869 instance=ExtResource("2_6vt1r")]
+transform = Transform3D(1.2, 0, 0, 0, 1.2, 0, 0, 0, 1.2, 0, -0.18324971, 0)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=517636557]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.053741366, 0.63831174, 0.008894324)
+shape = SubResource("BoxShape3D_y0jll")
+
+[node name="PlayerCards" type="Marker3D" parent="." unique_id=1127950342]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.4, 1.0254209, 0.25)
+
+[node name="DealerCards" type="Marker3D" parent="." unique_id=1008746293]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.4, 1.0277209, -0.2)
+
+[node name="StaticBody3D" type="StaticBody3D" parent="." unique_id=1013159388]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D" unique_id=1408450071]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.037796676, 0.545, 0)
+shape = SubResource("BoxShape3D_5u10v")

@@ -207,6 +207,11 @@ func checkInteracting(delta: float):
 			alpha = 1.0
 		if Input.is_action_just_pressed("interact") && not interactCollider.getIsSpinning():
 			interactCollider.spin()
+	elif interactCollider is BlackjackTable:
+		interactLabel.text = interactCollider.getInteractionText()
+		if not interactLabel.text.is_empty():
+			alpha = 1.0
+		interactCollider.handleInteraction()
 	elif Input.is_action_just_pressed("interact"):
 		var newSnowman = SNOWMAN_SCENE.instantiate()
 		get_tree().current_scene.add_child(newSnowman)

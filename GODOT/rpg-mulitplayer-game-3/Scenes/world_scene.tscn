@@ -16,6 +16,7 @@
 [ext_resource type="PackedScene" uid="uid://lroviu2e1hce" path="res://Assets/BuildingParts/Building_Wall_2m_LargeWindow_Bottom.tscn" id="12_lrk4t"]
 [ext_resource type="PackedScene" uid="uid://cno56a01y55o5" path="res://Assets/NeonSigns/arcade_neon_sign.glb" id="12_mpsdb"]
 [ext_resource type="PackedScene" uid="uid://pj04xk7vu7vr" path="res://Assets/BuildingParts/Building_Wall_2m_LargeWindow_Top.tscn" id="13_6feye"]
+[ext_resource type="PackedScene" uid="uid://bledl6k2pbej7" path="res://Scenes/blackjack_table.tscn" id="18_pftod"]
 [ext_resource type="PackedScene" uid="uid://ono2sa4ivn8c" path="res://Assets/BuildingParts/Street_Lamp.tscn" id="19_1r8y1"]
 [ext_resource type="PackedScene" uid="uid://bc2s8mp0gf01h" path="res://Assets/BuildingParts/Building_Addon_Banner_Cyan.tscn" id="20_cmwhy"]
 [ext_resource type="Script" uid="uid://dramvp607q8wp" path="res://Scripts/lockpicking_game.gd" id="20_ts8ld"]
@@ -598,7 +599,10 @@ transform = Transform3D(0.70710695, 0, 0.7071066, 0, 1, 0, -0.7071066, 0, 0.7071
 transform = Transform3D(0.7071066, 0, -0.70710695, 0, 1, 0, 0.70710695, 0, 0.7071066, -7.8197236, 7.022682, -5.8235674)
 
 [node name="Building_Lamp4" parent="CasinoBuilding4" unique_id=344913109 instance=ExtResource("11_827co")]
-transform = Transform3D(-3.059797e-07, 1, 4.371139e-08, 0, -4.371139e-08, 1, 1, 3.059797e-07, 1.3374798e-14, 0.30657673, 3.797916, -5.134755)
+transform = Transform3D(-3.059797e-07, 1, 4.371139e-08, 0, -4.371139e-08, 1, 1, 3.059797e-07, 1.3374798e-14, 1.5008974, 3.797916, -4.168128)
+
+[node name="Building_Lamp4" parent="CasinoBuilding4/Building_Lamp4" unique_id=1497470104 instance=ExtResource("11_827co")]
+transform = Transform3D(-4.371138e-08, 1, 0, -1, -4.371138e-08, 0, 0, 4.2351647e-22, 1, 0.64595985, -3.8309097, 0.02983284)
 
 [node name="Building_Lamp5" parent="CasinoBuilding4" unique_id=873501349 instance=ExtResource("11_827co")]
 transform = Transform3D(-3.059797e-07, 1, 4.371139e-08, 0, -4.371139e-08, 1, 1, 3.059797e-07, 1.3374798e-14, 0.3065796, 3.797916, -13.725633)
@@ -627,10 +631,13 @@ player = NodePath("../../Player")
 boxContainer = NodePath("../../ProjectileContainer")
 
 [node name="WheelSpin" parent="CasinoBuilding4" unique_id=2024974717 instance=ExtResource("30_7rv7f")]
-transform = Transform3D(2.2594085, 0, -0.11464487, 0, 2.2623153, 0, 0.11464487, 0, 2.2594085, 0.2860813, 1.2233052, -5.9826975)
+transform = Transform3D(2.2594085, 0, -0.11464487, 0, 2.2623153, 0, 0.11464487, 0, 2.2594085, 1.480401, 1.2233052, -5.0160704)
 
 [node name="casino_neon_sign" parent="CasinoBuilding4" unique_id=1924680547 instance=ExtResource("34_7jvnk")]
 transform = Transform3D(1.1049938, -0.003679577, 0.00043706317, -1.1394679e-08, -0.13033994, -1.097286, 0.0037054436, 1.0972799, -0.1303392, -2.2354307, 3.934948, 0.5090294)
+
+[node name="BlackjackTable" parent="CasinoBuilding4" unique_id=691174413 instance=ExtResource("18_pftod")]
+transform = Transform3D(0.52609444, 0, 0.85042614, 0, 1, 0, -0.85042614, 0, 0.52609444, -1.9080496, 0.94711614, -3.2421694)
 
 [node name="Player" parent="." unique_id=37705661 node_paths=PackedStringArray("start_point") instance=ExtResource("2_k1whg")]
 transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 1, -13.44236)
