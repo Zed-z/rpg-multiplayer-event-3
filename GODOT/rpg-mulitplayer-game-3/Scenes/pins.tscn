@@ -1,8 +1,48 @@
 [gd_scene format=3 uid="uid://7uxrn0idkhqw"]
 
 [ext_resource type="PackedScene" uid="uid://dlbhd1dk387ts" path="res://Scenes/bowling_pin.tscn" id="1_35saw"]
+[ext_resource type="Script" uid="uid://djw8yhp205q0j" path="res://Scripts/pins.gd" id="1_r5i7c"]
+
+[sub_resource type="Gradient" id="Gradient_r5i7c"]
+colors = PackedColorArray(1, 0, 0, 1, 1, 0.654902, 0, 1)
+
+[sub_resource type="GradientTexture1D" id="GradientTexture1D_r5i7c"]
+gradient = SubResource("Gradient_r5i7c")
+
+[sub_resource type="Curve" id="Curve_r5i7c"]
+_limits = [0.0, 10.703602, 0.0, 1.0]
+_data = [Vector2(0, 1), 0.0, 0.0, 0, 0, Vector2(0.81983244, 3.0646105), 0.0, 0.0, 0, 0, Vector2(0.9930168, 10.703602), 0.0, 0.0, 0, 0]
+point_count = 3
+
+[sub_resource type="CurveTexture" id="CurveTexture_r5i7c"]
+curve = SubResource("Curve_r5i7c")
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_exai8"]
+angle_min = -179.99998
+angle_max = 180.00002
+spread = 180.0
+initial_velocity_min = 25.0
+initial_velocity_max = 50.0
+gravity = Vector3(0, 0, 0)
+linear_accel_min = -10.000002
+linear_accel_max = -10.000002
+linear_accel_curve = SubResource("CurveTexture_r5i7c")
+tangential_accel_min = -2.2351742e-06
+tangential_accel_max = -2.2351742e-06
+damping_min = 5.0
+damping_max = 5.0
+color_ramp = SubResource("GradientTexture1D_r5i7c")
+hue_variation_min = -0.25000003
+hue_variation_max = 0.16999997
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_xpxg1"]
+vertex_color_use_as_albedo = true
+
+[sub_resource type="SphereMesh" id="SphereMesh_c7vrn"]
+material = SubResource("StandardMaterial3D_xpxg1")
 
 [node name="Pins" type="Node3D" unique_id=660414019]
+script = ExtResource("1_r5i7c")
 
 [node name="BowlingPin" parent="." unique_id=1211848543 instance=ExtResource("1_35saw")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.016983509, 0)
@@ -33,3 +73,18 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, -0.016983509, -6)
 
 [node name="BowlingPin5" parent="." unique_id=512657222 instance=ExtResource("1_35saw")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, -0.016983509, -4)
+
+[node name="GPUParticles3D" type="GPUParticles3D" parent="." unique_id=1568413809]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 18.817635, -2.6950727)
+emitting = false
+amount = 130
+lifetime = 0.5
+explosiveness = 0.6
+process_material = SubResource("ParticleProcessMaterial_exai8")
+draw_pass_1 = SubResource("SphereMesh_c7vrn")
+
+[node name="PartyTimer" type="Timer" parent="." unique_id=706806698]
+wait_time = 10.0
+one_shot = true
+
+[connection signal="timeout" from="PartyTimer" to="." method="_on_party_timer_timeout"]

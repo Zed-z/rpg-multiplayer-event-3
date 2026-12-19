@@ -129,6 +129,12 @@ quote = "Jestem pizza"
 author = "Ślepy Syzyf"
 metadata/_custom_type_script = "uid://ctq5nvqfcbcvp"
 
+[sub_resource type="Resource" id="Resource_exai8"]
+script = ExtResource("6_wytah")
+quote = "Bajo jajo, bajo jajo"
+author = "nieznany kierowca"
+metadata/_custom_type_script = "uid://ctq5nvqfcbcvp"
+
 [sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_yt7c5"]
 lifetime_randomness = 1.0
 emission_shape = 3
@@ -663,7 +669,7 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("5_hlxrk")
-quotesData = Array[ExtResource("6_wytah")]([SubResource("Resource_wytah"), SubResource("Resource_b102q"), SubResource("Resource_06ef1"), SubResource("Resource_dpbhl"), SubResource("Resource_n2p7l"), SubResource("Resource_yt7c5"), SubResource("Resource_cvnsp"), SubResource("Resource_0ql52"), SubResource("Resource_kbi8e"), SubResource("Resource_tgfwc"), SubResource("Resource_almnm")])
+quotesData = Array[ExtResource("6_wytah")]([SubResource("Resource_wytah"), SubResource("Resource_b102q"), SubResource("Resource_06ef1"), SubResource("Resource_dpbhl"), SubResource("Resource_n2p7l"), SubResource("Resource_yt7c5"), SubResource("Resource_cvnsp"), SubResource("Resource_0ql52"), SubResource("Resource_kbi8e"), SubResource("Resource_tgfwc"), SubResource("Resource_almnm"), SubResource("Resource_exai8")])
 quoteLabel = NodePath("QuoteLabel")
 authorLabel = NodePath("RichTextLabel")
 pressKeyToContinueLabel = NodePath("QuoteLabel2")
@@ -973,6 +979,6 @@ start_ready = true
 transform = Transform3D(0.31334966, 0, 0.94963783, 0, 1, 0, -0.94963783, 0, 0.31334966, 11.549716, 0.98508227, -12.274231)
 
 [node name="Pins" parent="." unique_id=660414019 instance=ExtResource("25_tgfwc")]
-transform = Transform3D(0.28284273, 0, 0.28284273, 0, 0.4, 0, -0.28284273, 0, 0.28284273, -12.592561, 0.53717446, -27.605345)
+transform = Transform3D(0.28284273, 0, 0.28284273, 0, 0.4, 0, -0.28284273, 0, 0.28284273, -12.609492, 0.53717446, -27.597754)
 
 [node name="ProjectileContainer" type="Node3D" parent="." unique_id=637241475]

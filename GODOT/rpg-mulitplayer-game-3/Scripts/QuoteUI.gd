@@ -59,7 +59,3 @@ func _close():
 	await tween.finished
 	hide()
 	remove_from_group("modal")
-
-# Called every frame. 'delta' is the elapsed time since the previous frame.
-func _process(delta):
-	pass

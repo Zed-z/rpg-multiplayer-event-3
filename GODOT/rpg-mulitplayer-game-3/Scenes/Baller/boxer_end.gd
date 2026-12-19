@@ -9,9 +9,6 @@ func _ready() -> void:
 	$Area3D.body_entered.connect(_entered)
 	await get_tree().process_frame
 
-func _process(delta: float) -> void:
-	pass
-
 func _entered(body:Node3D):
 	if body is RigidBody3D and not finished:
 		finished = true

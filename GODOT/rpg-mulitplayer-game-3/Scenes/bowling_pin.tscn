@@ -1,5 +1,7 @@
 [gd_scene format=3 uid="uid://dlbhd1dk387ts"]
 
+[ext_resource type="Script" uid="uid://pt1dur5m2lm3" path="res://Scripts/bowling_pin.gd" id="1_rcev7"]
+
 [sub_resource type="CylinderMesh" id="CylinderMesh_x0b15"]
 
 [sub_resource type="SphereMesh" id="SphereMesh_0a3vo"]
@@ -12,6 +14,7 @@ radius = 0.4501953
 
 [node name="BowlingPin" type="RigidBody3D" unique_id=580385712]
 mass = 0.03
+script = ExtResource("1_rcev7")
 
 [node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=852880468]
 transform = Transform3D(0.5, 0, 0, 0, 1, 0, 0, 0, 0.5, 0, 1.3272669, 0)

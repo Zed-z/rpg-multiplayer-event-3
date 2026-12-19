@@ -96,7 +96,7 @@ func stopArcade():
 func getGamePlayer():
 	return arcadeSubviewport.get_child(0).get_node_or_null(playerName)
 
-func _process(delta):
+func _process(_delta):
 	if view == null:
 		return
 	var gamePlayer = getGamePlayer()
