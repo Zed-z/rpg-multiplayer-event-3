@@ -44,6 +44,7 @@ func turnOnAggresiveMode(angry: bool):
 		$OmniLight3D.visible = true
 		$OmniLight3D2.visible = true
 		$Timer.start()
+		$AggroTimer.start(15) # reset time to 15s after each hit
 		return
 	$OmniLight3D.visible = false
 	$OmniLight3D2.visible = false
@@ -70,3 +71,7 @@ func shoot():
 
 func _on_timer_timeout():
 	shoot()
+
+
+func _on_aggro_timer_timeout() -> void:
+	turnOnAggresiveMode(false)

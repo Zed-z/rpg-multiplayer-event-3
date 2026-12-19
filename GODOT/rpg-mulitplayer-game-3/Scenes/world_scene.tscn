@@ -979,6 +979,6 @@ start_ready = true
 transform = Transform3D(0.31334966, 0, 0.94963783, 0, 1, 0, -0.94963783, 0, 0.31334966, 11.549716, 0.98508227, -12.274231)
 
 [node name="Pins" parent="." unique_id=660414019 instance=ExtResource("25_tgfwc")]
-transform = Transform3D(0.28284273, 0, 0.28284273, 0, 0.4, 0, -0.28284273, 0, 0.28284273, -12.592561, 0.53717446, -27.605345)
+transform = Transform3D(0.28284273, 0, 0.28284273, 0, 0.4, 0, -0.28284273, 0, 0.28284273, -12.609492, 0.53717446, -27.597754)
 
 [node name="ProjectileContainer" type="Node3D" parent="." unique_id=637241475]
