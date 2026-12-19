@@ -19,8 +19,8 @@ func play_anim(anim_name):
 		show_rifle(false)
 	$AnimationPlayer.play(anim_name)
 	
-func show_rifle(show : bool):
-	$Rifle.visible = show
+func show_rifle(vis : bool):
+	$Rifle.visible = vis
 
 # Called when the node enters the scene tree for the first time.
 func _ready():
@@ -29,7 +29,7 @@ func _ready():
 
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
-func _process(delta):
+func _process(_delta):
 	if(player != null):
 		lookAt(player.global_position)
 	

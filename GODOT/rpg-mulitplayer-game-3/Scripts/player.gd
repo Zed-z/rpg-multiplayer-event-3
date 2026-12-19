@@ -25,10 +25,18 @@ var gravity:Vector3 = Vector3(0,-12,0)
 
 @onready var snowballCrosshair: CanvasLayer = $SnowballCrosshair
 
+@onready var snowOverlay: ColorRect = $SnowedEffect/Overlay
+
+var snowOverlayStr: float:
+	set = setSnowOverlayStrength,
+	get = getSnowOverlayStrength
+
 var snowClickRequested: bool = false
 var charging := false
 var snowballCharge := 0.0
 var heldSnowballMaterial: StandardMaterial3D
+
+
 
 func _ready() -> void:
 	add_child(TOKEN_HUD_SCENE.instantiate())
@@ -157,7 +165,10 @@ func _physics_process(delta: float) -> void:
 	checkInteracting(delta)
 	#@igorekkedziorek: próbowałem robić śnieżki, nie wyszło :(
 	# naprawione :p
-
+	
+	# pasywne "odśnieżanie" ekranu :)
+	snowOverlayStr = clampf(snowOverlayStr - delta * 0.05, 0.0, 1.0)
+	
 
 func move(delta: float):
 	# Add the gravity.
@@ -173,8 +184,8 @@ func move(delta: float):
 	var input_dir := Input.get_vector("left", "right", "up", "down")
 	var direction = (head.transform.basis * transform.basis * Vector3(input_dir.x, 0, input_dir.y)).normalized()
 	if direction:
-		velocity.x = direction.x * SPEED
-		velocity.z = direction.z * SPEED
+		velocity.x = move_toward(velocity.x, direction.x * SPEED, SPEED)
+		velocity.z = move_toward(velocity.z, direction.z * SPEED, SPEED)
 	else:
 		velocity.x = move_toward(velocity.x, 0, SPEED)
 		velocity.z = move_toward(velocity.z, 0, SPEED)
@@ -222,3 +233,11 @@ func checkInteracting(delta: float):
 		interactLabel.modulate.a,
 		alpha,
 		delta / 0.2))
+
+func getSnowOverlayStrength() -> float:
+	var mat = snowOverlay.material as ShaderMaterial
+	return mat.get_shader_parameter("strength")
+
+func setSnowOverlayStrength(val: float):
+	var mat = snowOverlay.material as ShaderMaterial
+	mat.set_shader_parameter("strength", val)

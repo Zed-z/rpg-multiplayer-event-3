@@ -21,10 +21,6 @@ func _ready() -> void:
 	$GPUParticles3D5.emitting = false
 
 
-# Called every frame. 'delta' is the elapsed time since the previous frame.
-func _process(delta: float) -> void:
-	pass
-
 func _entered(body:Node3D):
 	if body is RigidBody3D and !finished:
 		sfx_finish.play()

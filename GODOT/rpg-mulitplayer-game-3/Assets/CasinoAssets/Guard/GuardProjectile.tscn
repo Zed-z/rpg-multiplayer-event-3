@@ -3,14 +3,23 @@
 [ext_resource type="Script" uid="uid://b6lxwj7pspmbp" path="res://Assets/CasinoAssets/Guard/guardProjectile.gd" id="1_dtqer"]
 
 [sub_resource type="SphereShape3D" id="SphereShape3D_n0tb7"]
-radius = 0.11219955
+radius = 0.12
 
 [sub_resource type="SphereMesh" id="SphereMesh_n0tb7"]
 
 [node name="Projectile" type="CharacterBody3D" unique_id=1531261048]
+collision_layer = 0
+collision_mask = 0
 script = ExtResource("1_dtqer")
+knockback = 20.0
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1601164586]
+visible = false
+shape = SubResource("SphereShape3D_n0tb7")
 
 [node name="Area3D" type="Area3D" parent="." unique_id=38091407]
+collision_layer = 0
+monitorable = false
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Area3D" unique_id=1330627835]
 shape = SubResource("SphereShape3D_n0tb7")

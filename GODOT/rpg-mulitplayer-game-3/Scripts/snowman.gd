@@ -40,6 +40,6 @@ func _physics_process(delta: float) -> void:
 		var towards_player = player.global_position - global_position
 		towards_player.y = 0
 		velocity = follow_speed * delta * towards_player.normalized()
-		var look_at = transform.looking_at(player.global_position)
-		transform = transform.interpolate_with(look_at, delta * rotation_speed)
+		var look_at_vec = transform.looking_at(player.global_position)
+		transform = transform.interpolate_with(look_at_vec, delta * rotation_speed)
 		move_and_slide()

@@ -4,10 +4,18 @@
 [ext_resource type="Material" uid="uid://cubwq2nluomdi" path="res://Assets/yellow_material.tres" id="3_feqbl"]
 [ext_resource type="AudioStream" uid="uid://c0nvbfoykthtt" path="res://Sounds/snowball_throw.wav" id="4_snowball_throw"]
 [ext_resource type="PackedScene" uid="uid://bmld1xfpu4uwr" path="res://UI/crosshair.tscn" id="5_crosshair"]
+[ext_resource type="Shader" uid="uid://bgufhcldd0rhy" path="res://Shaders/player_snowed.gdshader" id="5_fkybt"]
+[ext_resource type="Texture2D" uid="uid://gll71x64rx3y" path="res://Assets/Sprites/SnowFlake_programmer_art.png" id="6_x3wgy"]
 
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_qbkls"]
 
 [sub_resource type="CapsuleMesh" id="CapsuleMesh_rpqav"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_fkybt"]
+shader = ExtResource("5_fkybt")
+shader_parameter/snow_tex = ExtResource("6_x3wgy")
+shader_parameter/strength = 0.0
+shader_parameter/color = Color(0.8, 0.8, 1, 1)
 
 [node name="Player" type="CharacterBody3D" unique_id=37705661 node_paths=PackedStringArray("head", "cameraHolder", "camera", "interactRaycast", "interactLabel")]
 script = ExtResource("1_fgilr")
@@ -70,3 +78,15 @@ offset_right = 30.0
 offset_bottom = 53.0
 pivot_offset = Vector2(28, 11)
 text = "[E] Play"
+
+[node name="SnowedEffect" type="CanvasLayer" parent="." unique_id=1458676016]
+layer = -1
+
+[node name="Overlay" type="ColorRect" parent="SnowedEffect" unique_id=1062228756]
+material = SubResource("ShaderMaterial_fkybt")
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
