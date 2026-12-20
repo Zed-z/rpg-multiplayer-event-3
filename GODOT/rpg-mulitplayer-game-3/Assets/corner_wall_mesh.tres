@@ -1,6 +1,6 @@
-[gd_resource type="ArrayMesh" format=4]
+[gd_resource type="ArrayMesh" format=4 uid="uid://bqcvw3rlbgx2h"]
 
-[ext_resource type="Material" path="res://Assets/gold_material.tres" id="1_gybys"]
+[ext_resource type="Material" uid="uid://ngkdsn0se0bw" path="res://Assets/gold_material.tres" id="1_gybys"]
 
 [resource]
 _surfaces = [{

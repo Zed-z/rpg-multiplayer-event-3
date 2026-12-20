@@ -1,25 +1,26 @@
-[gd_scene load_steps=4 format=3]
+[gd_scene format=3 uid="uid://cl3qr0ij84wvg"]
 
-[ext_resource type="Script" path="res://Scripts/screen_effects.gd" id="1_effects"]
-[ext_resource type="Shader" path="res://Shaders/screen_effects.gdshader" id="2_shader"]
+[ext_resource type="Script" uid="uid://doamn43xor7q2" path="res://Scripts/screen_effects.gd" id="1_effects"]
+[ext_resource type="Shader" uid="uid://xr6v0al1u7e3" path="res://Shaders/screen_effects.gdshader" id="2_shader"]
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_effects"]
 shader = ExtResource("2_shader")
+shader_parameter/effect_time = 0.0
 shader_parameter/preset = 0
 
-[node name="ScreenEffects" type="CanvasLayer"]
-visible = false
+[node name="ScreenEffects" type="CanvasLayer" unique_id=24933011]
 layer = 20
+visible = false
 script = ExtResource("1_effects")
 
-[node name="Copy" type="BackBufferCopy" parent="."]
+[node name="Copy" type="BackBufferCopy" parent="." unique_id=517217810]
 copy_mode = 2
 
-[node name="Overlay" type="ColorRect" parent="."]
+[node name="Overlay" type="ColorRect" parent="." unique_id=1626024829]
+material = SubResource("ShaderMaterial_effects")
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 mouse_filter = 2
-material = SubResource("ShaderMaterial_effects")

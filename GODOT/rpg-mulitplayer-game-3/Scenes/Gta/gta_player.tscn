@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://blvkpqygc4bga"]
+
+[ext_resource type="Script" uid="uid://1vttavusjbig" path="res://Scripts/arcade_player.gd" id="1_x2754"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_x2754"]
+
+[node name="GtaPlayer" type="CharacterBody3D" unique_id=141778887]
+script = ExtResource("1_x2754")
+metadata/_custom_type_script = "uid://1vttavusjbig"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1897667745]
+shape = SubResource("BoxShape3D_x2754")

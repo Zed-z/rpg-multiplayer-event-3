@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://b262npywhk0h0"]
 
 [ext_resource type="Script" uid="uid://ct2rb57h3hrlm" path="res://Scripts/player.gd" id="1_fgilr"]
+[ext_resource type="AudioStream" uid="uid://bjsupj0cn3uhi" path="res://Sounds/splat.mp3" id="2_3smsa"]
 [ext_resource type="Material" uid="uid://cubwq2nluomdi" path="res://Assets/yellow_material.tres" id="3_feqbl"]
 [ext_resource type="AudioStream" uid="uid://c0nvbfoykthtt" path="res://Sounds/snowball_throw.wav" id="4_snowball_throw"]
 [ext_resource type="PackedScene" uid="uid://bmld1xfpu4uwr" path="res://UI/crosshair.tscn" id="5_crosshair"]
@@ -24,6 +25,9 @@ cameraHolder = NodePath("Head/CameraHolder")
 camera = NodePath("Head/CameraHolder/Camera3D")
 interactRaycast = NodePath("Head/CameraHolder/Camera3D/RayCast3D")
 interactLabel = NodePath("CanvasLayer/Control/Label")
+
+[node name="JumpSplat" type="AudioStreamPlayer" parent="." unique_id=804979994]
+stream = ExtResource("2_3smsa")
 
 [node name="SnowballThrowSound" type="AudioStreamPlayer" parent="." unique_id=775090482]
 stream = ExtResource("4_snowball_throw")

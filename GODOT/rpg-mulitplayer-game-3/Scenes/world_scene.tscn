@@ -34,6 +34,7 @@
 [ext_resource type="PackedScene" uid="uid://txnqstg3l3t7" path="res://Assets/CasinoAssets/Guard/guard.tscn" id="29_mp1t7"]
 [ext_resource type="PackedScene" uid="uid://df1jx0eiy0g2h" path="res://Assets/CasinoAssets/Wheelspin/wheelSpin.tscn" id="30_7rv7f"]
 [ext_resource type="PackedScene" uid="uid://btds462uljlwo" path="res://Assets/NeonSigns/casino_neon_sign.glb" id="34_7jvnk"]
+[ext_resource type="PackedScene" uid="uid://djyct8c6mojqn" path="res://Scenes/secret.tscn" id="36_cedgx"]
 [ext_resource type="Texture2D" uid="uid://bvsntsr47o548" path="res://Assets/Sprites/Baller_jumpscare.png" id="99_ballerjs"]
 
 [sub_resource type="BoxMesh" id="BoxMesh_road"]
@@ -982,3 +983,6 @@ transform = Transform3D(0.31334966, 0, 0.94963783, 0, 1, 0, -0.94963783, 0, 0.31
 transform = Transform3D(0.28284273, 0, 0.28284273, 0, 0.4, 0, -0.28284273, 0, 0.28284273, -12.609492, 0.53717446, -27.597754)
 
 [node name="ProjectileContainer" type="Node3D" parent="." unique_id=637241475]
+
+[node name="secret" parent="." unique_id=1371825207 instance=ExtResource("36_cedgx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 8.840211, 516.81885)
