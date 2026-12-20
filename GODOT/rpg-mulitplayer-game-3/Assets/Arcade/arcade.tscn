@@ -19,5 +19,5 @@ ao_texture = ExtResource("3_dtg7h")
 
 [node name="arcade" unique_id=1893414929 instance=ExtResource("1_t0fwa")]
 
-[node name="arcade_body" parent="." index="0" unique_id=429206345]
+[node name="arcade_body" parent="." index="0" unique_id=678212975]
 material_override = SubResource("StandardMaterial3D_0ak6u")

@@ -8,7 +8,7 @@
 [node name="character" unique_id=1906134546 instance=ExtResource("1_xs8h5")]
 script = ExtResource("2_f18kq")
 
-[node name="Skeleton3D" parent="Armature" parent_id_path=PackedInt32Array(1223180997) index="0" unique_id=662031948]
+[node name="Skeleton3D" parent="Armature" parent_id_path=PackedInt32Array(137481000) index="0" unique_id=1686329072]
 bones/4/rotation = Quaternion(3.906027e-09, 4.9288534e-08, 0.04369172, 0.9990451)
 bones/6/rotation = Quaternion(5.1534872e-08, -6.0387144e-08, -0.5069317, 0.86198616)
 bones/7/rotation = Quaternion(7.0099966e-09, -2.860616e-08, -0.19286442, 0.9812255)
@@ -21,7 +21,7 @@ bones/15/rotation = Quaternion(-0.0016827065, 1.7257746e-07, 1.6408846e-08, 0.99
 bones/17/rotation = Quaternion(-0.7546808, 8.519714e-08, -9.467827e-08, 0.6560921)
 bones/18/rotation = Quaternion(-0.0016827065, -1.7257746e-07, -1.6408846e-08, 0.99999857)
 
-[node name="AnimationPlayer" parent="." index="2" unique_id=264829664]
+[node name="AnimationPlayer" parent="." index="2" unique_id=1445506104]
 autoplay = &"Idle"
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="." index="3" unique_id=2057504937]

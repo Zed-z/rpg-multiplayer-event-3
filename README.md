@@ -1,0 +1,1 @@
+# kto zrobił readme w txt

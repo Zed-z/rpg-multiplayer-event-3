@@ -9,7 +9,7 @@ size = Vector3(0.79156494, 0.8347168, 0.21679688)
 [node name="wheelspin" unique_id=96689789 instance=ExtResource("1_b3fp4")]
 script = ExtResource("2_krgal")
 
-[node name="Cylinder" parent="." index="0" unique_id=1457881492]
+[node name="Cylinder" parent="." index="0" unique_id=2146435819]
 transform = Transform3D(6.5087605e-16, 1.48903085e-08, 0.34065056, 0.34065056, -1.48903085e-08, 0, 1.48903085e-08, 0.34065056, -1.48903085e-08, 0, 0.35047093, 0)
 
 [node name="StaticBody3D" type="StaticBody3D" parent="." index="2" unique_id=953657612]
